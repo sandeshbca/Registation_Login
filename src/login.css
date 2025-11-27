@@ -1,0 +1,63 @@
+*{
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    justify-items: center;
+    margin-top: 155px;
+    background-color: rgb(171, 136, 204);
+}
+
+.container{
+    width: 455px;
+    height: 490px;
+    background-color: rgb(104, 104, 214);
+    justify-items: center;
+    
+}
+.login>input{
+    width: 235px;
+    height: 32px;
+    border-radius: 5px;
+   border: 3px solid palegoldenrod;
+   box-shadow: 0px 5px 13px rgb(6, 6, 247);
+    
+}
+.login{
+  /* margin-top: 70px; */
+  padding-top: 40px;
+  font-size: larger;
+   font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+   display: flex;
+   flex-direction: column;
+   
+    
+    
+}
+.login>button{
+    height: 35px;
+    background-color: yellow;
+    box-shadow: 0px 5px 13px rgb(6, 6, 247);
+    font-size: medium;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    
+}
+
+
+
+.login>h2{
+    margin-left: 65px;
+
+
+}
+
+.login>label{
+    font-family:'Times New Roman', Times, serif;
+    padding-top: px;
+}
+img{
+    width: 450px;
+    
+}
